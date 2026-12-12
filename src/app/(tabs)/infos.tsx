@@ -1,6 +1,9 @@
-import { StyleSheet, Text, View } from 'react-native';
+import { useRouter } from 'expo-router';
+import { Pressable, StyleSheet, Text, View } from 'react-native';
 
 export default function InfosScreen() {
+  const router = useRouter();
+
   return (
     <View style={styles.container}>
       <Text style={styles.title}>Faculté des Sciences Appliquées</Text>
@@ -13,6 +16,13 @@ export default function InfosScreen() {
           locales et statiques.
         </Text>
       </View>
+
+      <Pressable
+        style={styles.testButton}
+        onPress={() => router.push('/activites/inconnu' as any)}
+      >
+        <Text style={styles.testButtonText}>Tester ID inconnu</Text>
+      </Pressable>
     </View>
   );
 }
@@ -24,4 +34,12 @@ const styles = StyleSheet.create({
   card: { backgroundColor: '#fff', padding: 16, borderRadius: 12, gap: 10 },
   text: { fontSize: 15, color: '#1e293b' },
   note: { fontSize: 14, color: '#64748b', fontStyle: 'italic', marginTop: 8 },
+  testButton: {
+    marginTop: 20,
+    padding: 12,
+    backgroundColor: '#fee2e2',
+    borderRadius: 8,
+    alignItems: 'center',
+  },
+  testButtonText: { color: '#b91c1c', fontWeight: '600' },
 });

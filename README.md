@@ -28,4 +28,16 @@ Application mobile développée avec React Native et Expo Router pour la gestion
 
 ## 4. Captures d'écran
 
-*(Ici tu peux insérer tes images : `![Accueil](./captures/1-accueil.png)`)*
+## 4. Captures d'écran
+
+### Accueil
+![Accueil](./captures/1-accueil.jpg)
+
+### Filtre (Ateliers disponibles)
+![Filtre](./captures/2-filtre.jpg)
+
+### Détail valide (a1)
+![Détail valide](./captures/3-detail.jpg)
+
+### Identifiant inconnu
+![Identifiant inconnu](./captures/4-introuvable.jpg)
