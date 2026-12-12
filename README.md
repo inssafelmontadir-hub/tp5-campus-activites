@@ -1,5 +1,10 @@
 # TP5 Autonome : CampusActivités (IAIL S5)
 
+* **Réalisé par :** Inssaf Elmontadir
+* **Filière :** IAIL S5 — Faculté des Sciences Appliquées, Ouarzazate
+* **Encadré par :** Pr. OMARI Kamal
+* **Année universitaire :** 2026–2027
+
 Application mobile développée avec React Native et Expo Router pour la gestion et la consultation des activités de la FSA Ouarzazate.
 
 ## 1. Différence entre Tabs, Stack, route `[id]` et paramètre de recherche
